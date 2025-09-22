@@ -100,18 +100,7 @@ public class Mesa {
     }
 
 
-    public void mostrar() {
-        if (cabeza == null) {
-            System.out.println("Mesa vacía");
-            return;
-        }
-
-        Nodo actual = cabeza;
-        do {
-            System.out.println(actual.pastor.getNombre());
-            actual = actual.siguiente;
-        } while (actual != cabeza);
-    }
+    
 
     public List<Pastor> listarPastores() {
         List<Pastor> lista = new ArrayList<>();
